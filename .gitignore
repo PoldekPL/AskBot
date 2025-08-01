@@ -1,0 +1,14 @@
+env
+venv
+.env
+.venv
+
+.vscode
+
+token
+token.txt
+
+wordlist
+wordlist.txt
+
+greet_channels.json
